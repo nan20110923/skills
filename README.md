@@ -8,15 +8,7 @@ Personal agent skills, written in English and installable with the
 | Skill | Description |
 | --- | --- |
 | [`clx-dev`](skills/engineering/clx-dev/SKILL.md) | Scaffold, build, run, and debug coloX cartridges for ColoPLAY and ColoPLAY V2. |
-| [`unovel`](skills/writing/unovel/unovel/SKILL.md) | Writing hub: route novel workflows, inspect books/bookshelves, answer story Q&A, manage chapters/backups, and export manuscripts. |
-| [`unovel-start`](skills/writing/unovel/unovel-start/SKILL.md) | Start a new novel or short story workspace, brainstorm directions, and build core settings and outline. |
-| [`unovel-plan`](skills/writing/unovel/unovel-plan/SKILL.md) | Build story outlines, structured chapter briefs, or short-story scene beat sheets with context readiness checks. |
-| [`unovel-write`](skills/writing/unovel/unovel-write/SKILL.md) | Draft chapters or short stories, continue scenes, rewrite passages, run small batches, and safely finalize drafts. |
-| [`unovel-review`](skills/writing/unovel/unovel-review/SKILL.md) | Review drafts or chapters for continuity, character knowledge, brief fulfillment, and prose habits with targeted local fixes. |
-| [`unovel-notes`](skills/writing/unovel/unovel-notes/SKILL.md) | Update chapter recaps, character status and knowledge gaps, story timeline, and foreshadowing notes with approval. |
-| [`unovel-style`](skills/writing/unovel/unovel-style/SKILL.md) | Extract editable style notes from sample text, customize prose habits, and run side-by-side A/B trial paragraphs. |
-| [`unovel-import`](skills/writing/unovel/unovel-import/SKILL.md) | Import an author's existing TXT/Markdown draft with chapter split preview and reverse-extract story notes. |
-| [`unovel-study`](skills/writing/unovel/unovel-study/SKILL.md) | Study an external reference book for structure, pacing, suspense, and craft without copying original plot or characters. |
+| [`unovel`](skills/writing/unovel/unovel/SKILL.md) | Novel and short-story writing suite: start here to plan, draft, review, track story notes, manage chapters/backups, and export manuscripts. |
 
 ## Install
 
@@ -32,6 +24,9 @@ npx skills add nan20110923/skills -a claude-code
 
 # A single skill
 npx skills add nan20110923/skills --skill clx-dev -a opencode
+
+# The full unovel writing suite (all 9 unovel skills at once)
+npx skills add https://github.com/nan20110923/skills/tree/main/skills/writing/unovel -a '*'
 
 # See what the repository contains without installing
 npx skills add nan20110923/skills --list
